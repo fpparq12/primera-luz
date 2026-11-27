@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Primera Luz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="contenedor">
+        <p class="versiculo" id="versiculo"></p>
+        <p class="referencia" id="referencia"></p>
+        
+        <div class="botones">
+            <button class="boton" id="botonFavorito" onclick="guardarFavorito()">❤️</button>
+            <button class="boton" onclick="compartir()">Compartir</button>
+            <button class="boton" onclick="verFavoritos()">📖</button>
+            <button class="boton" onclick="document.getElementById('subirFondo').click()">🖼️</button>
+            <input type="file" id="subirFondo" accept="image/*" onchange="cambiarFondo(event)">
+            <button class="boton" onclick="quitarFondo()">✕</button>
+        </div>
+        
+        <p class="logo">Primera Luz</p>
+    </div>
+
+    <div class="favoritos" id="pantallaFavoritos">
+        <h2>Mis Favoritos</h2>
+        <div id="listaFavoritos"></div>
+        <button class="botonCerrar" onclick="cerrarFavoritos()">✕</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
